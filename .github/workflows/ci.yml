@@ -9,6 +9,7 @@ on:
 jobs:
   backend-ci:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
 
@@ -22,6 +23,12 @@ jobs:
           pip install -r requirements-serve.txt
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install "pytest>=8.0" "httpx>=0.27"
+          pip install "dvc[gdrive]>=3.50"
+
+      - name: Pull model files from Google Drive
+        env:
+          GDRIVE_CREDENTIALS_DATA: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: dvc pull
 
       - name: Compile
         run: python -m compileall -q app src

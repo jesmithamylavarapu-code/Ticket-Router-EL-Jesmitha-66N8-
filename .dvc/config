@@ -1,4 +1,5 @@
 [core]
     remote = storage
 ['remote "storage"']
-    url = /content/drive/MyDrive/ticketrouter-dvc
+    url = gdrive://14glAvCt3FYgfk0vM13SvifCOecnAc-Bp
+    gdrive_use_service_account = true

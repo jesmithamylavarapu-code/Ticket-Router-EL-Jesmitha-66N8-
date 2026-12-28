@@ -24,6 +24,7 @@ jobs:
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install "pytest>=8.0" "httpx>=0.27"
           pip install "dvc[gdrive]>=3.50"
+          pip install --force-reinstall "cryptography==43.0.3" "pyOpenSSL==24.2.1"
 
       - name: Pull model files from Google Drive
         env:

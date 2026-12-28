@@ -9,6 +9,7 @@ data/prepared
 !/models/
 /models/*
 !/models/config.json
+!/models/featurizer.json
 
 # Python
 __pycache__/

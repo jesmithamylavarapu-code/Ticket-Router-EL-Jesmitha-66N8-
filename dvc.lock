@@ -5,8 +5,8 @@ stages:
     deps:
     - path: src/prepare.py
       hash: md5
-      md5: 9d37c64d3e09a1923bab43a1d8cc8139
-      size: 2849
+      md5: 9277973d63a5b8af882ccb8b76aed053
+      size: 2975
     params:
       params.yaml:
         data:
@@ -16,26 +16,26 @@ stages:
     outs:
     - path: data/prepared
       hash: md5
-      md5: 9ac91afaa48633cbe793ba4bc24f61ed.dir
-      size: 9273004
+      md5: ec903f783ca163a18e44f0e02ea60f82.dir
+      size: 9294289
       nfiles: 2
   baseline:
     cmd: python -m src.baseline
     deps:
     - path: data/prepared
       hash: md5
-      md5: 9ac91afaa48633cbe793ba4bc24f61ed.dir
-      size: 9273004
+      md5: ec903f783ca163a18e44f0e02ea60f82.dir
+      size: 9294289
       nfiles: 2
     - path: src/baseline.py
       hash: md5
-      md5: 6a40a021053bfc46b9f909a988d6a352
-      size: 1568
+      md5: edc685d06e14dedc8d984d9ea40af7ff
+      size: 1637
     outs:
     - path: metrics/baseline.json
       hash: md5
-      md5: bd45a941dbb97d006b44e288e681753d
-      size: 110
+      md5: c412618a3d007cc7a4732335498f55f8
+      size: 114
   train:
     cmd: python -m src.train
     deps:

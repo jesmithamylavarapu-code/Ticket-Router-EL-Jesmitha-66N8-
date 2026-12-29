@@ -6,10 +6,6 @@ logs/
 reports/
 build/
 data/prepared
-!/models/
-/models/*
-!/models/config.json
-!/models/featurizer.json
 
 # Python
 __pycache__/
@@ -40,3 +36,10 @@ frontend/.env.*
 
 # Runtime-generated files (URLs, logs, process state)
 runtime/
+
+/models/
+
+# Local recovery backups
+models_backup_*/
+models_drive_backup_*/
+recovered_model/

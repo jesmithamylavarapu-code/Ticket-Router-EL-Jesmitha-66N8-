@@ -46,16 +46,16 @@ stages:
       nfiles: 2
     - path: src/features.py
       hash: md5
-      md5: 0b3ffb8d3b1b16e9832b5d86c966d10c
-      size: 2188
+      md5: 211086a0d798312de08bbb3b8153fcbf
+      size: 2296
     - path: src/model.py
       hash: md5
-      md5: e8ebc75f6fc6c1d0b8b4aedd3e5689ca
-      size: 1221
+      md5: 1074691fa8e3a0ee24d8084a0ea3374f
+      size: 1283
     - path: src/train.py
       hash: md5
-      md5: ac94b5d7a2e16f8891c1869c98c06991
-      size: 11792
+      md5: 844859b2b6ed95ca0fae51e73c94a6f3
+      size: 12231
     params:
       params.yaml:
         features:
@@ -72,10 +72,10 @@ stages:
     outs:
     - path: metrics/fasttext.json
       hash: md5
-      md5: a401c71f14be63fff57e2cb1ec71f0bd
-      size: 237
+      md5: 501cdf99d16c993d2dd053a51801cf89
+      size: 236
     - path: models
       hash: md5
-      md5: c611d7f1db628ce6b9c2dad61985e83e.dir
+      md5: 3be0b983258324327be48b0b6960b512.dir
       size: 81858027
       nfiles: 4
